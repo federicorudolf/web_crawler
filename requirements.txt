@@ -1,0 +1,23 @@
+# Core
+sqlalchemy==2.0.23
+alembic==1.12.1
+psycopg2-binary==2.9.9
+pydantic-settings==2.13.1
+python-dotenv==1.0.0
+
+# HTTP & CLI
+httpx==0.25.1
+typer[all]==0.24.1
+rich==13.7.0
+
+# AI & scraping
+anthropic==0.84.0
+playwright==1.58.0
+
+# Email
+sendgrid==6.12.5
+
+# Dev / linting / testing
+pytest==9.0.2
+black==26.3.1
+ruff==0.15.6
